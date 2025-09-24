@@ -5,7 +5,8 @@ from models import User
 from views.admin_panel import run_admin_panel
 from views.personel_panel import run_personel_panel, run_exam, show_exam_results
 from views.logger import write_log
-
+from db import create_tables
+create_tables()
 st.set_page_config(page_title="Sınav Sistemi", layout="centered")
 
 # 🔍 URL parametrelerinden oturum bilgisi al
